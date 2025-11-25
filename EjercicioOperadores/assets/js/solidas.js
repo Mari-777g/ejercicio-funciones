@@ -1,30 +1,49 @@
-// solidas.js
-// Funciones para calcular volúmenes de sólidos.
-
-function volumenCubo(l) {
-  return Math.pow(l, 3);
+/**
+ * CUBO
+ */
+function volumenCubo() {
+    let l = parseFloat(document.getElementById("ladoCubo").value);
+    let v = Math.pow(l, 3);
+    document.getElementById("resCubo").innerText = "Volumen: " + v;
 }
 
-function volumenParalelepipedo(l, b, h) {
-  return l * b * h;
+/**
+ *  PARALELEPÍPEDO 
+ */
+
+function volumenParalelepipedo() {
+    let l = parseFloat(document.getElementById("largoPar").value);
+    let b = parseFloat(document.getElementById("anchoPar").value);
+    let h = parseFloat(document.getElementById("altoPar").value);
+    let v = l * b * h;
+    document.getElementById("resParalelepipedo").innerText = "Volumen: " + v;
 }
 
-function volumenCilindro(r, h) {
-  return Math.PI * Math.pow(r, 2) * h;
+/**
+ * CILINDRO
+ */
+function volumenCilindro() {
+    let r = parseFloat(document.getElementById("radioCil").value);
+    let h = parseFloat(document.getElementById("alturaCil").value);
+    let v = Math.PI * Math.pow(r, 2) * h;
+    document.getElementById("resCilindro").innerText = "Volumen: " + v.toFixed(2);
 }
 
-function volumenEsfera(r) {
-  return (4 / 3) * Math.PI * Math.pow(r, 3);
+/**
+ * ESFERA
+ */
+function volumenEsfera() {
+    let r = parseFloat(document.getElementById("radioEsf").value);
+    let v = (4 / 3) * Math.PI * Math.pow(r, 3);
+    document.getElementById("resEsfera").innerText = "Volumen: " + v.toFixed(2);
 }
 
-function volumenCono(r, h) {
-  return (1 / 3) * Math.PI * Math.pow(r, 2) * h;
+/**
+ * Cono 
+ */
+function volumenCono() {
+    let r = parseFloat(document.getElementById("radioCono").value);
+    let h = parseFloat(document.getElementById("alturaCono").value);
+    let v = (1 / 3) * Math.PI * Math.pow(r, 2) * h;
+    document.getElementById("resCono").innerText = "Volumen: " + v.toFixed(2);
 }
-
-const figurasSolidas = [
-  { nombre: "Cubo", inputs: ["l"], formula: "Volumen = l × l × l", fn: volumenCubo },
-  { nombre: "Paralelepípedo", inputs: ["l","b","h"], formula: "Volumen = l × b × h", fn: volumenParalelepipedo },
-  { nombre: "Cilindro", inputs: ["r","h"], formula: "Volumen = π × r² × h", fn: volumenCilindro },
-  { nombre: "Esfera", inputs: ["r"], formula: "Volumen = 4/3 × π × r³", fn: volumenEsfera },
-  { nombre: "Cono", inputs: ["r","h"], formula: "Volumen = 1/3 × π × r² × h", fn: volumenCono }
-];

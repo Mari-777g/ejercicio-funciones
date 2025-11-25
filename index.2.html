@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Figuras Sólidas</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body class="bg-secondary">
+
+<header>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary shadow">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="index.html">Figuras Planas</a>
+            <a class="navbar-brand" href="index.html">Figuras Sólidas</a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navFiguras">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navFiguras">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#cubo">Cubo</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#paralelepipedo">Paralelepipedo</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#cilindro">Cilindro</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#esfera">Esfera</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#cono">Cono</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+</header>
+
+
+<main class="container py-5">
+
+    <h2 class="text-center mt-5">Figuras Sólidas</h2>
+
+<!-- CUBO -->
+<section id="cubo" class="my-5">
+    <div class="card p-4 shadow">
+        <h3>Cubo</h3>
+        <p>Fórmula: V = l³</p>
+
+        <label>Lado (l)</label>
+        <input id="ladoCubo" type="number" class="form-control mb-3">
+
+        <button class="btn btn-primary" onclick="volumenCubo()">Calcular</button>
+        <p id="resCubo" class="mt-3 fw-bold"></p>
+    </div>
+</section>
+
+<!-- PARALELEPÍPEDO -->
+<section id="paralelepipedo" class="my-5">
+    <div class="card p-4 shadow">
+        <h3>Paralelepípedo</h3>
+        <p>Fórmula: V = l x b x h</p>
+
+        <label>Largo (l)</label>
+        <input id="largoPar" type="number" class="form-control mb-2">
+
+        <label>Ancho (b)</label>
+        <input id="anchoPar" type="number" class="form-control mb-2">
+
+        <label>Altura (h)</label>
+        <input id="altoPar" type="number" class="form-control mb-2">
+
+        <button class="btn btn-primary mt-3" onclick="volumenParalelepipedo()">Calcular</button>
+        <p id="resParalelepipedo" class="fw-bold mt-3"></p>
+    </div>
+</section>
+
+<!-- CILINDRO -->
+<section id="cilindro" class="my-5">
+    <div class="card p-4 shadow">
+        <h3>Cilindro</h3>
+        <p>Fórmula: V = π r² h</p>
+
+        <label>Radio (r)</label>
+        <input id="radioCil" type="number" class="form-control mb-2">
+
+        <label>Altura (h)</label>
+        <input id="alturaCil" type="number" class="form-control mb-2">
+
+        <button class="btn btn-primary mt-3" onclick="volumenCilindro()">Calcular</button>
+        <p id="resCilindro" class="fw-bold mt-3"></p>
+    </div>
+</section>
+
+<!-- ESFERA -->
+<section id="esfera" class="my-5">
+    <div class="card p-4 shadow">
+        <h3>Esfera</h3>
+        <p>Fórmula: V = 4/3 π r³</p>
+
+        <label>Radio (r)</label>
+        <input id="radioEsf" type="number" class="form-control mb-3">
+
+        <button class="btn btn-primary" onclick="volumenEsfera()">Calcular</button>
+        <p id="resEsfera" class="mt-3 fw-bold"></p>
+    </div>
+</section>
+
+<!-- CONO -->
+<section id="cono" class="my-5">
+    <div class="card p-4 shadow">
+        <h3>Cono</h3>
+        <p>Fórmula: V = 1/3 π r² h</p>
+
+        <label>Radio (r)</label>
+        <input id="radioCono" type="number" class="form-control mb-2">
+
+        <label>Altura (h)</label>
+        <input id="alturaCono" type="number" class="form-control mb-2">
+
+        <button class="btn btn-primary mt-3" onclick="volumenCono()">Calcular</button>
+        <p id="resCono" class="fw-bold mt-3"></p>
+    </div>
+</section>
+
+</main>
+
+
+<footer class="text-center p-4 bg-light mt-5 shadow-sm">
+    <p class="text-muted m-0">Actividad Figuras -- HTML5 + Bootstrap</p>
+</footer>
+
+
+<script src="EjercicioOperadores/assets/js/bootstrap.bundle.min.js"></script>
+<script src="EjercicioOperadores/assets/js/solidas.js"></script>
+
+</body>
+</html>

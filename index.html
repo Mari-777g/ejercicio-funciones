@@ -1,46 +1,221 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Actividad - Figuras (Áreas y Volúmenes)</title>
-  <link rel="stylesheet" href="EjercicioOperadores/assets/css/bootstrap.rtl.min.css">
-  <link rel="stylesheet" href="assets/css/styles.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Figuras Planas</title>
+  <link rel="stylesheet" href="EjercicioOperadores/assets/css/bootstrap.min.css">
 </head>
-<body class="bg-light">
-  <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
-    <div class="container">
-      <a class="navbar-brand" href="index.html">Actividad Figuras</a>
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
-        <span class="navbar-toggler-icon"></span>
-      </button>
 
-      <div class="collapse navbar-collapse" id="nav">
-        <ul class="navbar-nav ms-auto">
-          <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
-          <li class="nav-item"><a class="nav-link" href="figuras.html">Todas las Figuras</a></li>
-        </ul>
+<body class="bg-secondary">
+
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary shadow">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="index.html">Figuras Planas</a>
+        <a class="navbar-brand" href="index.2.html">Figuras Sólidas</a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navFiguras">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navFiguras">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="#triangulo">Triángulo</a></li>
+            <li class="nav-item"><a class="nav-link" href="#paralelogramo">Paralelogramo</a></li>
+            <li class="nav-item"><a class="nav-link" href="#rectangulo">Rectángulo</a></li>
+            <li class="nav-item"><a class="nav-link" href="#cuadrado">Cuadrado</a></li>
+            <li class="nav-item"><a class="nav-link" href="#rombo">Rombo</a></li>
+            <li class="nav-item"><a class="nav-link" href="#cometa">Cometa</a></li>
+            <li class="nav-item"><a class="nav-link" href="#trapecio">Trapecio</a></li>
+            <li class="nav-item"><a class="nav-link" href="#circulo">Círculo</a></li>
+          </ul>
+        </div>
       </div>
-    </div>
-  </nav>
+    </nav>
+  </header>
 
-  <main class="container py-4">
-    <h1 class="mb-3 text-center">Cálculo de Áreas y Volúmenes</h1>
 
-    <div class="mb-3">
-      <input id="search" type="text" class="form-control" placeholder="Buscar figura..." />
-    </div>
+  <main class="container py-5">
 
-    <div id="figurasContainer" class="row g-4">
-      <!-- app.js generará tarjetas aquí -->
-    </div>
+    <h2 class="text-center mt-5">Figuras Planas</h2>
+
+    <!-- TRIÁNGULO -->
+    <section id="triangulo" class="my-5">
+      <div class="card p-4 shadow">
+        <h3>Triángulo</h3>
+        <p>Fórmula: (base x altura) / 2</p>
+
+        <div class="row">
+          <div class="col-md-6">
+            <label>Base</label>
+            <input id="baseTri" type="number" class="form-control mb-2">
+          </div>
+
+          <div class="col-md-6">
+            <label>Altura</label>
+            <input id="alturaTri" type="number" class="form-control mb-2">
+          </div>
+
+          <div class="col-12 mt-3">
+            <button class="btn btn-primary" onclick="areaTriangulo()">Calcular</button>
+            <p id="resTriangulo" class="mt-3 fw-bold"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- PARALELOGRAMO -->
+    <section id="paralelogramo" class="my-5">
+      <div class="card p-4 shadow">
+        <h3>Paralelogramo</h3>
+        <p>Fórmula: base x altura</p>
+
+        <div class="row">
+          <div class="col-md-6">
+            <label>Base</label>
+            <input id="basePar" type="number" class="form-control mb-2">
+          </div>
+
+          <div class="col-md-6">
+            <label>Altura</label>
+            <input id="alturaPar" type="number" class="form-control mb-2">
+          </div>
+
+          <div class="col-12 mt-3">
+            <button class="btn btn-primary" onclick="areaParalelogramo()">Calcular</button>
+            <p id="resParalelogramo" class="mt-3 fw-bold"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- RECTÁNGULO -->
+    <section id="rectangulo" class="my-5">
+      <div class="card p-4 shadow">
+        <h3>Rectángulo</h3>
+        <p>Fórmula: base x altura</p>
+
+        <div class="row">
+          <div class="col-md-6">
+            <label>Base</label>
+            <input id="baseRec" type="number" class="form-control mb-2">
+          </div>
+
+          <div class="col-md-6">
+            <label>Altura</label>
+            <input id="alturaRec" type="number" class="form-control mb-2">
+          </div>
+
+          <div class="col-12 mt-3">
+            <button class="btn btn-primary" onclick="areaRectangulo()">Calcular</button>
+            <p id="resRectangulo" class="mt-3 fw-bold"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- CUADRADO -->
+    <section id="cuadrado" class="my-5">
+      <div class="card p-4 shadow">
+        <h3>Cuadrado</h3>
+        <p>Fórmula: lado²</p>
+
+        <label>Lado:</label>
+        <input id="ladoCuad" type="number" class="form-control mb-3">
+
+        <button class="btn btn-primary" onclick="areaCuadrado()">Calcular</button>
+        <p id="resCuadrado" class="mt-3 fw-bold"></p>
+      </div>
+    </section>
+
+
+    <!-- ROMBO -->
+    <section id="rombo" class="my-5">
+      <div class="card p-4 shadow">
+        <h3>Rombo</h3>
+        <p>Fórmula: (D x d) / 2</p>
+
+        <label>Diagonal mayor (D)</label>
+        <input id="Drombo" type="number" class="form-control mb-2">
+
+        <label>Diagonal menor (d)</label>
+        <input id="drombo" type="number" class="form-control mb-2">
+
+        <button class="btn btn-primary mt-3" onclick="areaRombo()">Calcular</button>
+        <p id="resRombo" class="fw-bold mt-3"></p>
+      </div>
+    </section>
+
+
+    <!-- COMETA -->
+    <section id="cometa" class="my-5">
+      <div class="card p-4 shadow">
+        <h3>Cometa</h3>
+        <p>Fórmula: (D x d) / 2</p>
+
+        <label>Diagonal mayor (D)</label>
+        <input id="Dcometa" type="number" class="form-control mb-2">
+
+        <label>Diagonal menor (d)</label>
+        <input id="dcometa" type="number" class="form-control mb-2">
+
+        <button class="btn btn-primary mt-3" onclick="areaCometa()">Calcular</button>
+        <p id="resCometa" class="fw-bold mt-3"></p>
+      </div>
+    </section>
+
+
+    <!-- TRAPECIO -->
+    <section id="trapecio" class="my-5">
+      <div class="card p-4 shadow">
+        <h3>Trapecio</h3>
+        <p>Fórmula: ((B + b) x h) / 2</p>
+
+        <label>Base mayor (B)</label>
+        <input id="Btrap" type="number" class="form-control mb-2">
+
+        <label>Base menor (b)</label>
+        <input id="btrap" type="number" class="form-control mb-2">
+
+        <label>Altura (h)</label>
+        <input id="htrap" type="number" class="form-control mb-2">
+
+        <button class="btn btn-primary mt-3" onclick="areaTrapecio()">Calcular</button>
+        <p id="resTrapecio" class="fw-bold mt-3"></p>
+      </div>
+    </section>
+
+
+    <!-- CÍRCULO -->
+    <section id="circulo" class="my-5">
+      <div class="card p-4 shadow">
+        <h3>Círculo</h3>
+        <p>Fórmula: π x r²</p>
+
+        <label>Radio</label>
+        <input id="radioCir" type="number" class="form-control mb-3">
+
+        <button class="btn btn-primary" onclick="areaCirculo()">Calcular</button>
+        <p id="resCirculo" class="mt-3 fw-bold"></p>
+      </div>
+    </section>
+
   </main>
 
-  <footer class="text-center py-3 text-muted">Proyecto basado en: <code>/mnt/data/01_Fundamentos_Java_Script_P2.pdf</code></footer>
 
-  <script src="assets/js/bootstrap.bundle.min.js"></script>
-  <script src="assets/js/planas.js"></script>
-  <script src="assets/js/solidas.js"></script>
-  <script src="assets/js/app.js"></script>
+  <footer class="text-center p-4 bg-light mt-5 shadow-sm">
+    <p class="text-muted m-0">Actividad Figuras | HTML5 + Bootstrap</p>
+  </footer>
+
+
+  <script src="EjercicioOperadores/assets/js/bootstrap.bundle.min.js"></script>
+  <script src="EjercicioOperadores/assets/js/planas.js"></script>
+
 </body>
+
 </html>

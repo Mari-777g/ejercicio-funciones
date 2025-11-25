@@ -1,47 +1,78 @@
-// planas.js
-// Funciones para calcular áreas de figuras planas.
-// Todas devuelven Number (resultado) y esperan parámetros numéricos positivos.
-
-function areaTriangulo(b, h) {
-  return (b * h) / 2;
+/**
+ * TRIÁNGULO
+*/
+function areaTriangulo() {
+    let b = parseFloat(document.getElementById("baseTri").value);
+    let h = parseFloat(document.getElementById("alturaTri").value);
+    let a = (b * h) / 2;
+    document.getElementById("resTriangulo").innerText = "Área: " + a;
 }
 
-function areaParalelogramo(b, h) {
-  return b * h;
+/**
+ * PARALELOGRAMO
+*/
+function areaParalelogramo() {
+    let b = parseFloat(document.getElementById("basePar").value);
+    let h = parseFloat(document.getElementById("alturaPar").value);
+    let a = b * h;
+    document.getElementById("resParalelogramo").innerText = "Área: " + a;
 }
 
-function areaRectangulo(b, a) {
-  return b * a;
+/**
+ * RECTANGULO
+*/
+function areaRectangulo() {
+    let b = parseFloat(document.getElementById("baseRec").value);
+    let h = parseFloat(document.getElementById("alturaRec").value);
+    let a = b * h;
+    document.getElementById("resRectangulo").innerText = "Área: " + a;
 }
 
-function areaCuadrado(a) {
-  return Math.pow(a, 2);
+/**
+ * CUADRADO
+*/
+function areaCuadrado() {
+    let lado = parseFloat(document.getElementById("ladoCuad").value);
+    let a = Math.pow(lado, 2);
+    document.getElementById("resCuadrado").innerText = "Área: " + a;
 }
 
-function areaRombo(D, d) {
-  return (D * d) / 2;
+/**
+ * ROMBO
+*/
+function areaRombo() {
+    let D = parseFloat(document.getElementById("Drombo").value);
+    let d = parseFloat(document.getElementById("drombo").value);
+    let a = (D * d) / 2;
+    document.getElementById("resRombo").innerText = "Área: " + a;
 }
 
-function areaCometa(D, d) {
-  return (D * d) / 2;
+/**
+ * COMETA
+*/
+function areaCometa() {
+    let D = parseFloat(document.getElementById("Dcometa").value);
+    let d = parseFloat(document.getElementById("dcometa").value);
+    let a = (D * d) / 2;
+    document.getElementById("resCometa").innerText = "Área: " + a;
 }
 
-function areaTrapecio(B, b, h) {
-  return ((B + b) * h) / 2;
+/**
+ * Trapecio
+*/
+function areaTrapecio() {
+    let B = parseFloat(document.getElementById("Btrap").value);
+    let b = parseFloat(document.getElementById("btrap").value);
+    let h = parseFloat(document.getElementById("htrap").value);
+    let a = ((B + b) * h) / 2;
+    document.getElementById("resTrapecio").innerText = "Área: " + a;
 }
 
-function areaCirculo(r) {
-  return Math.PI * Math.pow(r, 2);
+/**
+ * Circulo
+*/
+function areaCirculo() {
+    let r = parseFloat(document.getElementById("radioCir").value);
+    let a = Math.PI * Math.pow(r, 2);
+    document.getElementById("resCirculo").innerText = "Área: " + a.toFixed(2);
 }
-
-// Exponer un objeto con metadatos (útil si quieres listarlas dinámicamente)
-const figurasPlanas = [
-  { nombre: "Triángulo", inputs: ["b","h"], formula: "Área = (b × h) / 2", fn: areaTriangulo },
-  { nombre: "Paralelogramo", inputs: ["b","h"], formula: "Área = b × h", fn: areaParalelogramo },
-  { nombre: "Rectángulo", inputs: ["b","a"], formula: "Área = b × a", fn: areaRectangulo },
-  { nombre: "Cuadrado", inputs: ["a"], formula: "Área = a²", fn: areaCuadrado },
-  { nombre: "Rombo", inputs: ["D","d"], formula: "Área = (D × d) / 2", fn: areaRombo },
-  { nombre: "Cometa", inputs: ["D","d"], formula: "Área = (D × d) / 2", fn: areaCometa },
-  { nombre: "Trapecio", inputs: ["B","b","h"], formula: "Área = ((B + b) × h) / 2", fn: areaTrapecio },
-  { nombre: "Círculo", inputs: ["r"], formula: "Área = π × r²", fn: areaCirculo }
-];
